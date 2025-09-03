@@ -1,0 +1,63 @@
+{
+    "domain": "google.com",
+    "timestamp": "2025-09-03T10:57:22.831675Z",
+    "subdomains": [
+        {
+            "subdomain": "www.google.com",
+            "ip": "142.250.183.228",
+            "cname": "-"
+        },
+        {
+            "subdomain": "mail.google.com",
+            "ip": "142.250.193.37",
+            "cname": "-"
+        },
+        {
+            "subdomain": "api.google.com",
+            "ip": "142.250.193.4",
+            "cname": "api.l.google.com."
+        },
+        {
+            "subdomain": "blog.google.com",
+            "ip": "172.217.24.73",
+            "cname": "www.blogger.com."
+        },
+        {
+            "subdomain": "admin.google.com",
+            "ip": "142.250.194.14",
+            "cname": "-"
+        },
+        {
+            "subdomain": "vpn.google.com",
+            "ip": "64.9.224.69",
+            "cname": "-"
+        },
+        {
+            "subdomain": "support.google.com",
+            "ip": "142.250.194.14",
+            "cname": "-"
+        },
+        {
+            "subdomain": "news.google.com",
+            "ip": "142.250.193.46",
+            "cname": "-"
+        },
+        {
+            "subdomain": "shop.google.com",
+            "ip": "74.125.24.92",
+            "cname": "-"
+        }
+    ],
+    "open_ports": [
+        {
+            "port": 80,
+            "service": "http",
+            "status": "Open"
+        },
+        {
+            "port": 443,
+            "service": "https",
+            "status": "Open"
+        }
+    ]
+}

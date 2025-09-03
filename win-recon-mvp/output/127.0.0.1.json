@@ -1,0 +1,14 @@
+{
+  "target": "127.0.0.1",
+  "timestamp": "2025-08-26T12:58:33.503532Z",
+  "dns": {
+    "query": "127.0.0.1",
+    "ptr": "DESKTOP-7P99714"
+  },
+  "open_ports": [
+    135,
+    445
+  ],
+  "http": [],
+  "subdomains": []
+}

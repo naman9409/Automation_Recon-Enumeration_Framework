@@ -1,0 +1,10 @@
+Subdomain,IP,CNAME,Port,Service,Status
+www.google.com,142.250.183.228,-,80,http,Open
+mail.google.com,142.250.193.37,-,443,https,Open
+api.google.com,142.250.193.4,api.l.google.com.,,,
+blog.google.com,172.217.24.73,www.blogger.com.,,,
+admin.google.com,142.250.194.14,-,,,
+vpn.google.com,64.9.224.69,-,,,
+support.google.com,142.250.194.14,-,,,
+news.google.com,142.250.193.46,-,,,
+shop.google.com,74.125.24.92,-,,,
